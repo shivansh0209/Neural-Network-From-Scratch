@@ -5,11 +5,16 @@ from sklearn.metrics import confusion_matrix
 
 
 def initialize_params(input_size, n_hidden, output_size):
+    std1 = np.sqrt(2.0 / (input_size + n_hidden))
+    std2 = np.sqrt(2.0 / (n_hidden + output_size))
+
     rng = np.random.default_rng()
-    w1 = rng.random((input_size, n_hidden))
-    w2 = rng.random((n_hidden, output_size))
-    b1 = rng.random((1, n_hidden))
-    b2 = rng.random((1, output_size))
+
+    w1 = rng.normal(0.0, std1, size=(input_size, n_hidden))
+    w2 = rng.normal(0.0, std2, size=(n_hidden, output_size))
+
+    b1 = np.zeros((1, n_hidden))
+    b2 = np.zeros((1, output_size))
     return w1, w2, b1, b2
 
 

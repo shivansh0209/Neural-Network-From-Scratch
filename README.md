@@ -260,6 +260,21 @@ This notebook compares:
 
 and evaluates their effect on model performance.
 
+### 5. Gradient Desecnt analysis
+
+Run:
+
+```text
+05_batch_and_stochastic_gd.ipynb
+```
+
+It compares:
+* Pure SGD Gradient Descent
+* Mini-Batch Gradient Descent
+* Batch Gradient Descent
+
+and evaluates their effect on model performance.
+
 ---
 
 ## Learning Outcomes
